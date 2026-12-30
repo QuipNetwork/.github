@@ -25,6 +25,6 @@ Quip Network gives you quantum compute without owning a quantum computer, and po
 
 ## Contribute and report problems
 
-Development happens on GitLab, at [gitlab.com/quip.network](https://gitlab.com/quip.network). The GitHub repositories are copies of the GitLab projects.
+Development happens on GitLab, at [github.com/QuipNetwork](https://github.com/QuipNetwork). The GitHub repositories are copies of the GitLab projects.
 
 Open an issue in the repository that has the problem. Report a security vulnerability privately, as the [security policy](https://github.com/QuipNetwork/.github/blob/main/SECURITY.md) describes. Do not open a public issue for a vulnerability.
